@@ -17,3 +17,9 @@ Dieses Repository ist das Semesterprojekt in Konfigurationsmanagement. Es dient 
 ## Weiterentwickeln
 
 Die offenen Aufgaben stehen in [ISSUES.md](ISSUES.md).
+
+
+## Über dieses Projekt
+
+Quizmaster ist ein kleines Konsolen-Quiz in Java, das wir im Kurs GDS
+verwenden, um den Git-Workflow mit Forks, Branches und Pull Requests zu üben.
